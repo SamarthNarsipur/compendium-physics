@@ -9,3 +9,7 @@ I will add
 
 back to coding!
 
+40m in, just added the sine graph and diffraction pattern done with the modifications of the backgrounds.
+
+now, time to design the main page, ill add a header, and make sections for the features i want like the units, and stuff. Back to coding!
+
