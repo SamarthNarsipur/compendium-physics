@@ -13,3 +13,4 @@ back to coding!
 
 now, time to design the main page, ill add a header, and make sections for the features i want like the units, and stuff. Back to coding!
 
+53min in, there was a really silly typo in the vector diagram, i missed a quote " and now i fixed it, added a small detail and reference section under the header time to code the main contents of my page!!! 
