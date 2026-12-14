@@ -16,3 +16,6 @@ now, time to design the main page, ill add a header, and make sections for the f
 53min in, there was a really silly typo in the vector diagram, i missed a quote " and now i fixed it, added a small detail and reference section under the header time to code the main contents of my page!!! 
 
 1h 10min in, i added an index for the chapters and put some important constants like the h, hbar, G c and stuff, back to work!
+
+1h 27min in, I am finnaly done with formatting the HTML canvas now, time to add colours and the vibes it it. I am starting with style.css now!
+
