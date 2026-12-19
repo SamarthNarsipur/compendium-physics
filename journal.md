@@ -19,3 +19,9 @@ now, time to design the main page, ill add a header, and make sections for the f
 
 1h 27min in, I am finnaly done with formatting the HTML canvas now, time to add colours and the vibes it it. I am starting with style.css now!
 
+day 2 of coding, been like 4 days i had urgent work so had to go out. Now, i will start with style.css @starting today!
+
+so, ill assing the colors to certain strings cuz typing those numbers out acc to the stype again and again is really painful... \(0_0)/
+
+11min in, i will now start designing the main textbook page container like add the page texture, the bg, and the styles reqired for a page and the space for addingt the chapters names....
+
