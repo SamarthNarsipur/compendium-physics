@@ -58,3 +58,94 @@ body {
     z-index: 0;
 }
 
+header {
+    position: relative;
+    z-index: 1;
+    border-bottom: 3px double var(--border-double);
+    padding-bottom: 1.2rem;
+    margin-bottom: 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.header-title-block h1 {
+    font-size: 2.3rem;
+    font-weight: 700;
+    letter-spacing: 0.03rem;
+    text-transform: uppercase;
+    color: var(--ink-primary);
+    line-height: 1.1;
+}
+
+.header-title-block p {
+    font-style: italic;
+    font-size: 1.15rem;
+    color: var(--ink-secondary);
+    margin-top: 0.3rem;
+}
+
+.catalog-meta {
+    font-family:'Courier Prime', monospace;
+    font-size: 0.85rem;
+    text-align: right;
+    color: var(--ink-secondary);
+    padding: 0.4rem 0.7rem;
+    background: rgba(255, 255, 255, 0.3);
+}
+
+.content-grid {
+    position: relative;
+    z-index: 1;
+    display: grid;
+    grid-template-columns: 310px 1fr;
+    gap: 2.5rem;
+}
+
+.toc-panel {
+    border-right: 1px solid rgba(43, 41, 39, 0.3);
+    padding-right: 1.8rem;
+}
+
+.toc-heading {
+    font-family: 'Courier Prime', monospace;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--accent-crimson);
+    border-bottom: 1px soldo var(--accent-crimson);
+    padding-bottom: 0.4rem;
+    margin-bottom: 1.2rem;
+}
+
+.chapter-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+}
+
+.chapter-btn {
+    width: 100%;
+    text-align: left;
+    background: transparent;
+    padding: 0.75rem 0.9rem;
+    cursor: pointer;
+    font-family: 'EB Garamond', Georgia, serif;
+    transition: all 0.15s ease;
+    position: relative;
+}
+
+.chapter-btn:hover {
+    background: rgba(29, 53, 87, 0.06);
+    border-color: rgba(29, 53, 87, 0.25);
+}
+
+.chapter-btn:active {
+    background: var(--paper-dark);
+    border: 1px solid var(--ink-primary);
+    box-shadow: 3px 3px 0px var(--ink-primary);
+}
+

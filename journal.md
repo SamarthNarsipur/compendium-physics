@@ -25,3 +25,4 @@ so, ill assing the colors to certain strings cuz typing those numbers out acc to
 
 11min in, i will now start designing the main textbook page container like add the page texture, the bg, and the styles reqired for a page and the space for addingt the chapters names....
 
+46 min in, i added the design to the main page of our compendium. i added the style to the buttons like the chapter name sbuttons and the style to our page now ill will ad the style to the chapter names and stuff! letss go!
