@@ -115,7 +115,7 @@ header {
     text-transform: uppercase;
     letter-spacing: 0.1em;
     color: var(--accent-crimson);
-    border-bottom: 1px soldo var(--accent-crimson);
+    border-bottom: 1px solid var(--accent-crimson);
     padding-bottom: 0.4rem;
     margin-bottom: 1.2rem;
 }
@@ -136,6 +136,7 @@ header {
     font-family: 'EB Garamond', Georgia, serif;
     transition: all 0.15s ease;
     position: relative;
+    border: 1px solid transparent;
 }
 
 .chapter-btn:hover {
@@ -167,7 +168,7 @@ header {
 .chapter-sub {
     font-size: 0.95rem;
     font-style: italic;
-    color: var(--ink-seconday);
+    color: var(--ink-secondary);
 }
 
 .constants-box {
@@ -211,7 +212,7 @@ header {
 .folio-page-num {
     font-family: 'Courier Prime', monospace;
     font-size: 0.9rem;
-    color: var(--ink0secondary);
+    color: var(--ink-secondary);
 }
 
 .formula-cards {
@@ -256,8 +257,8 @@ header {
     text-align: center;
     background:rgba(232, 224, 208, 0.35);
     border-top: 1px dotted rgba(0, 0, 0, 0.15);
-    border-bottom: 1px dotter rgba(0, 0, 0, 0.15);
-    margin: 0.5 rem 0;
+    border-bottom: 1px dotted rgba(0, 0, 0, 0.15);
+    margin: 0.5rem 0;
     overflow-x: auto;
 }
 
