@@ -33,3 +33,5 @@ so, ill assing the colors to certain strings cuz typing those numbers out acc to
 
 1hr 36min in, i am done with fixing the typos in the style.css and had to make a few changes in index.html. now, i will proceed to enginner the working of our website, coding the script.js... cya
 
+38min into day 3, i now am adding the formulas to the .js OMGGG WHY IS LATEX SOO HARD?!?!?!?
+
