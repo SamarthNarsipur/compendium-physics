@@ -30,3 +30,6 @@ so, ill assing the colors to certain strings cuz typing those numbers out acc to
 1hr 18min in, now i am styling the place where the math equations will exist which and the chapter names and the notes for each formula...
 
 1hr 28min in, i have donr the style to the infor part of the formula and to the place it will be displayed and i have designd the footer of the page and the text whgich is supposewd to be in it. now i will have to fix the bugs i the file style.css.....
+
+1hr 36min in, i am done with fixing the typos in the style.css and had to make a few changes in index.html. now, i will proceed to enginner the working of our website, coding the script.js... cya
+
