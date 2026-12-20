@@ -35,3 +35,6 @@ so, ill assing the colors to certain strings cuz typing those numbers out acc to
 
 38min into day 3, i now am adding the formulas to the .js OMGGG WHY IS LATEX SOO HARD?!?!?!?
 
+WHY THE HELL IS LATEX SO CONFUSING SMBDY PLS MAKE IT EZZ OMGG i am typing my fav section now, quantum mechanicsss! :> 54 min in!
+
+1h 3m in, finnaly i am done with typing out ALL the formulas, thier latex and a short note on it, now i will code the behaviour of buttons and stuff!

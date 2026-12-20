@@ -80,6 +80,63 @@ const physicsData = [
     {
         id: "thermodynamics",
         roman: "CHAPTER III",
-        
+        name: "Thermodynamics",
+        sub: "Heat Engines, Entropy & Kinetic Theory",
+        folio: "FOLIO pp. 97-134",
+        formulas: [
+            {
+                title: "First Law Of Thermodynamics",
+                tag: "Eq. 3.1",
+                latex: "$$dU = \\delta Q - \\delta W = nC_V dT$$",
+                notes: "Very popular eqn, beat yourself if you dint know this. Conservation of energy in thermodynamic process"
+            },
+            {
+                title: "Boltzmann-Planck Entropy",
+                tag: "Eq. 3.2",
+                latex: "$$S = k_B \\ln \\Omega, \\qquad dS \\ge \\frac{\\delta Q}{T}$$",
+                notes: "uh, it connects macroscopic thermodynamic entropy S to the  multiplicity omega of accessible microscopic states"
+            },
+            {
+                title: "Carnot Cycle Maximum Efficiency",
+                tag: "Eq. 3.3",
+                latex: "$$\\eta_{\\text{max}} = 1 - \\frac{T_C}{T_H}$$",
+                notes: "Absolute upper bound on thermal efficiency for any reversible reaction blah blah blaahh"
+            }
+        ]
+    },
+    {
+        id: "quantum",
+        roman: "CHAPTER IV",
+        name: "Quanutm and Relativity THIS IS MY FAV",
+        sub: "Wavefunctions, Uncertainty & Spacetime Invariants",
+        folio: "FOLIO pp.173-218",
+        formulas: [
+            {
+                title: "Time dependent Schrodinger Equation",
+                tag: "Eq. 4.1",
+                latex: "$$i\\hbar \\frac{\\partial \\Psi(\\vec{r}, t)}{\\partial t} = \\left[ -\\frac{\\hbar^2}{2m}\\nabla^2 + V(\\vec{r}, t) \\right]\\Psi(\\vec{r}, t)$$",
+                notes: "ts has the most aura. the fundamental dynamical equation governing the unitary time evolution"
+            },
+            {
+                title: "Heisenberg Uncertanity Principle",
+                tag: "Eq. 4.2",
+                latex: "$$\\sigma_x \\sigma_p \\ge \\frac{\\hbar}{2}, \\qquad [\\hat{x}, \\hat{p}] = i\\hbar$$",
+                notes: "quantum limit of the simultaneous satndard deviations of non-commuting observable positions"
+            },
+            {
+                title: "de Broglie Matter-Wave Hypothesis",
+                tag: "Eq. 4.3",
+                latex: "$$\\lambda = \\frac{h}{p}, \\qquad E = h\\nu = \\hbar\\omega$$",
+                notes: "Do you really need this? search this one up man pls im too lazy to type it out plsss"
+            },
+            {
+                title: "Einstein's Photoelcetric Equation",
+                tag: "Eq. 4.4",
+                latex: "$$K_{\\text{max}} = h\\nu - \\phi_0 = eV_s$$",
+                notes: "Maximum kinetic energy of ejected photoelectrons equals incident photon energy - work function"
+            }
+        ]
+
     }
-]
+];
+
