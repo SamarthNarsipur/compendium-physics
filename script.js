@@ -140,3 +140,75 @@ const physicsData = [
     }
 ];
 
+const chapterListEl = document.getElementById("chapterList");
+const activeTitleEl = document.getElementById("activeChapterTitle");
+const folioPageEl = document.getElementById("folioPage");
+const formulaContainerEl = document.getElementById("formulaContainer");
+
+let currentChapterId = physicsData[0].id;
+
+function makeEl(tag, className, text) {
+    const el = document.createElement(tag);
+    if (className) el.className = className;
+    if (text) el.textContent = text;
+    return el;
+}
+
+function renderChapterList() {
+    chapterListEl.textContent = "";
+
+    physicsData.forEach((chapter, index) => {
+        const li = makeEl("li");
+        const btn = makeEl("button", "chapter-btn");
+        btn.type = "button";
+
+        if (chapter.id === currentChapterId) {
+            btn.style.background = "var(--paper-dark)";
+            btn.style.border = "1px solid var(--ink-primary)";
+            btn.style.boxShadow = "3px 3px 0px var(--ink-primary)";
+        }
+
+        btn.appendChild(makeEl("span", "chapter-num", chapter.roman));
+        btn.appendChild(makeEl("span", "chapter-name", chapter.name));
+        btn.appendChild(makeEl("span", "chapter-sub", chapter.sub));
+
+        btn.addEventListener("click", () => {
+            currentChapterId = chapter.id;
+            renderChapterList();
+            renderFormulas(chapter, index + 1);
+        });
+
+        li.appendChild(btn);
+        chapterListEl.appendChild(li);
+    });
+}
+
+function renderFormulas(chapter, chapterIndex) {
+    const romanNumerals = ["I", "II", "III", "IV"];
+    activeTitleEl.textContent = romanNumerals[chapterIndex - 1] + ". " + chapter.name;
+    folioPageEl.textContent = chapter.folio;
+    formulaContainerEl.textContent = "";
+
+    chapter.formulas.forEach((item) => {
+        const entry = makeEl("article", "formula-entry");
+        const topRow = makeEl("div", "formula-top-row");
+
+        topRow.appendChild(makeEl("span", "formula-title", item.title));
+        topRow.appendChild(makeEl("span", "eq-tag", item.tag));
+
+        entry.appendChild(topRow);
+        entry.appendChild(makeEl("div", "math-display", item.latex));
+        entry.appendChild(makeEl("p", "formula-notes", item.notes));
+
+        formulaContainerEl.appendChild(entry);
+    });
+
+    if (window.MathJax && window.MathJax.typesetPromise) {
+        window.MathJax.typesetPromise([formulaContainerEl]);
+    }
+}
+
+document.addEventListener("DOMContentLoaded", () => {
+    renderChapterList();
+    renderFormulas(physicsData[0], 1);
+});

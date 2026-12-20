@@ -38,3 +38,6 @@ so, ill assing the colors to certain strings cuz typing those numbers out acc to
 WHY THE HELL IS LATEX SO CONFUSING SMBDY PLS MAKE IT EZZ OMGG i am typing my fav section now, quantum mechanicsss! :> 54 min in!
 
 1h 3m in, finnaly i am done with typing out ALL the formulas, thier latex and a short note on it, now i will code the behaviour of buttons and stuff!
+
+1h 35min in, i am done with the code, now ill go do some debugging and find typos in it! yehhahah
+
