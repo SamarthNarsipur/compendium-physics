@@ -41,3 +41,4 @@ WHY THE HELL IS LATEX SO CONFUSING SMBDY PLS MAKE IT EZZ OMGG i am typing my fav
 
 1h 35min in, i am done with the code, now ill go do some debugging and find typos in it! yehhahah
 
+1hr 43min in, I AM DONE WITH FIXING ALL THE BUGS! THW WEBPAGE LOOKS REALLY COOL!. time to make a final commit and submit the project! ^_^

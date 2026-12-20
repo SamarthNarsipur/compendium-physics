@@ -15,7 +15,7 @@ const physicsData = [
             {
                 title: "Work-Kinetic Energy Theorem",
                 tag: "Eq. 1.2",
-                latex: "$$W_{\\text{net}} = \\int_{\\vec{r}_1}^{\\vec{r}_2} \\vec{F} \\cdot d\\var{r} = Delta K = \\frac{1}{2}mv_f^2 - \\frac{1}{2}mv_i^2$$",
+                latex: "$$W_{\\text{net}} = \\int_{\\vec{r}_1}^{\\vec{r}_2} \\vec{F} \\cdot d\\vec{r} = \Delta K = \\frac{1}{2}mv_f^2 - \\frac{1}{2}mv_i^2$$",
                 notes: "Work done by all forces equals the net energy change in translational motion"
             },
             {
@@ -48,7 +48,7 @@ const physicsData = [
             {
                 title: "Gauss's Law for Electrostatistics",
                 tag: "Eq. 2.1",
-                latex: "$$\\oint \\vec{E} \\cdot d\\vec{A} = frac{Q_{\\text{enc}}}{\\varepsilon_0} \\quad \\Longleftrightarrow \\quad \\nabla \\cdot \\vec{E} = \\frac{\\rho}{\\varepsilon_0}$$",
+                latex: "$$\\oint \\vec{E} \\cdot d\\vec{A} = \\frac{Q}{\\varepsilon_0}$$",
                 notes: "Finds the total flux passing through a closed gaussian surface"
             },
             {
