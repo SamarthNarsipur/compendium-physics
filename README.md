@@ -14,8 +14,10 @@ I did NOT use AI for this project, and the used part is only for the place to LE
 
 
 ### Setup Instructions
-This is a purely browser based application which means, you DO NOT require to download any type of application or install a wizard.
+This is a purely browser based application which means, you DO NOT require to download any type of application or install a wizard.   
 All you gotta do to click on the link below OR go to the pages of this repository and have a look at the live page link there! yayyy that simple???
+
+https://samarthnarsipur.github.io/compendium-physics/
 ### Outro
 Yes, this does solve a looot of problems! (you will get it only if u a physics studeenttt)...Please feel free tweak it or make improvements. HAVE A GREAT DAY AHED
 ps. I love Quantum Physics and Aerospace Engineering. ^_^ ^_^
